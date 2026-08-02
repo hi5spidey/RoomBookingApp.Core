@@ -1,0 +1,11 @@
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\bin\Debug\net10.0\RoomBookingApp.Core.deps.json
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\bin\Debug\net10.0\RoomBookingApp.Core.dll
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\bin\Debug\net10.0\RoomBookingApp.Core.pdb
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\obj\Debug\net10.0\RoomBookingApp.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\obj\Debug\net10.0\RoomBookingApp.Core.AssemblyInfoInputs.cache
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\obj\Debug\net10.0\RoomBookingApp.Core.AssemblyInfo.cs
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\obj\Debug\net10.0\RoomBookingApp.Core.csproj.CoreCompileInputs.cache
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\obj\Debug\net10.0\RoomBookingApp.Core.dll
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\obj\Debug\net10.0\refint\RoomBookingApp.Core.dll
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\obj\Debug\net10.0\RoomBookingApp.Core.pdb
+C:\Users\hi5sp\source\repos\RoomBookingApp\RoomBookingApp.Core\obj\Debug\net10.0\ref\RoomBookingApp.Core.dll

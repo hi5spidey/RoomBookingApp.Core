@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RoomBookingApp.core.Tests/RoomBookingApp.Core.Tests.csproj" />
+  <Project Path="RoomBookingApp.Core/RoomBookingApp.Core.csproj" Id="d55b83e9-fbd8-4e5f-bd54-464a71f619ac" />
+</Solution>
