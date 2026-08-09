@@ -1,0 +1,14 @@
+﻿using RoomBookingApp.Core.Domain;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace RoomBookingApp.Core.DataServices
+{
+    public interface IRoomBookingService
+    {
+        void Save(RoomBooking roomBooking);
+        
+        IEnumerable<Room> GetAvailableRooms(DateTime date);
+    }
+}
